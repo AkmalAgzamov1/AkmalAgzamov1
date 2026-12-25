@@ -2,11 +2,11 @@
 
 I'm a computer science student at Yuan Ze University in Taiwan. I build tools that solve problems students around me have.
 
-## YZU Judge
+## YZU Judge · Used and sponsored by Yuan Ze University.
 
 [![Solving a problem on YZU Judge and getting an Accepted verdict](https://raw.githubusercontent.com/AkmalAgzamov1/YZU-judge/main/docs/images/demo.gif)](https://yzujudge.com)
 
-An online judge for practicing the CPE, the programming exam many university students in Taiwan must pass to graduate. **Used and sponsored by Yuan Ze University.**
+An online judge for practicing the CPE, the programming exam many university students in Taiwan must pass to graduate. 
 
 - Over 300 problems from past exams and 38 mock exams built from real papers
 - Runs Python, C/C++ and Java, with each test in its own Docker sandbox
